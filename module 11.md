@@ -12,10 +12,36 @@ Algorithm:
 5.	Call the max_of_four function with the input integers and store the result in the greater variable
  
 Program:
-//type your code here
+```
+
+#include <stdio.h>
+
+int max_of_four(int n1, int n2, int n3, int n4) {
+    int max = n1;
+    
+    if(n2 > max) max = n2;
+    if(n3 > max) max = n3;
+    if(n4 > max) max = n4;
+    
+    return max;
+}
+
+int main() {
+    int n1, n2, n3, n4, greater;
+    
+    scanf("%d %d %d %d", &n1, &n2, &n3, &n4);
+    
+    greater = max_of_four(n1, n2, n3, n4);
+    
+    printf("Greatest number: %d\n", greater);
+    
+    return 0;
+}
+```
 
 Output:
-//paste your output here
+<img width="206" height="274" alt="image" src="https://github.com/user-attachments/assets/8b50ac2d-66fb-4b6f-83c4-6fed752cca94" />
+
 
 Result:
 Thus, the program  that create a function to find the greatest number is verified successfully.
@@ -36,10 +62,14 @@ Algorithm:
 7.	Call the calculate_the_max function with input values.
  
 Program:
-//type your code here
+```
+<img width="206" height="274" alt="image" src="https://github.com/user-attachments/assets/531695c7-ce97-46c7-9942-a69b17144da1" />
+
+```
 
 Output:
-//paste your output here
+<img width="196" height="212" alt="image" src="https://github.com/user-attachments/assets/e7f3ce84-f748-4f47-b53d-e804bcf2f9a8" />
+
 
 Result:
 Thus, the program to print the maximum values for the AND, OR and XOR comparisons
@@ -59,10 +89,48 @@ Algorithm:
 5.	Use a for loop to iterate over the queries.
  
 Program:
-//type your code here
+```
+#include<stdio.h>
+int main()
+{
+  int noshel,noque;
+  scanf("%d%d",&noshel,&noque);
+  int shelarr[noshel][noshel];
+  int nobookarr[noshel];
+  int k=0,c=0;
+  for(int i=0;i<noque;i++)
+  {
+    int queno;
+    scanf("%d",&queno);
+    if(queno==1)
+    {
+      int shelno,nopage;
+      scanf("%d%d",&shelno,&nopage);
+      shelarr[shelno][k]=nopage;
+      nobookarr[shelno]=c+=1;
+      k=k+1;
+    }
+    else if(queno==2)
+    {
+      int pshelno,pbookno;
+      scanf("%d%d",&pshelno,&pbookno);
+      printf("%d",shelarr[pshelno][pbookno]);
+    }
+    else if(queno==3)
+    {
+      int ppshelno;
+      scanf("%d",&ppshelno);
+      printf("%d",nobookarr[ppshelno]);
+    }
+  }
+}
+
+
+
+```
 
 Output:
-//paste your output here
+<img width="187" height="153" alt="image" src="https://github.com/user-attachments/assets/75370b57-3d17-4d42-80a5-6c23e5dad842" />
 
 
 Result:
@@ -86,10 +154,27 @@ Algorithm:
 
 
 Program:
-//type your code here
+```
+#include<stdio.h>
+int main()
+{
+  int n;
+  scanf("%d",&n);
+  int a[n];
+  int sum=0;
+  for(int i=0;i<n;i++)
+  {
+    scanf("%d",&a[i]);
+    sum=sum+a[i];
+  }
+  printf("%d",sum);
+}
+
+
+```
 
 Output:
-//paste your output here
+<img width="346" height="169" alt="image" src="https://github.com/user-attachments/assets/80b4527a-7641-4d5e-827f-cbafd37ea902" />
 
  
 
@@ -120,11 +205,29 @@ o	If a character is not a space, it may belong to a word. If it's the first non-
 
 
 Program:
-//type your code here
+```
+#include<stdio.h>
+#include<string.h>
+int main()
+{
+    char str[100];
+    fgets(str,sizeof(str),stdin);
+    int len=sizeof(str);
+    int count=1;
+     for(int i=0;i<len-1;i++){
+         if(str[i]==' ')
+         count++;
+         
+     }
+     printf("Total number of words in the string is :%d",count);
+    return 0;
+}
+
+
+```
 
 Output:
-//paste your output here
-
+<img width="948" height="143" alt="image" src="https://github.com/user-attachments/assets/c2956ae8-9faa-46f6-8120-7739bd3f7aed" />
 
 
 Result:
